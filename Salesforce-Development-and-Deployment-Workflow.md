@@ -12,7 +12,8 @@ It is possible to use an Eclipse setup but it largely not worth the effort unles
 When opening the `Developer Console` in the sandbox, you are able to make direct changes to Apex triggers and classes. They can be found by using the IDE to open the files. This allows you to write and debug code, interacting with staging data or script generated test data from Salesforce tests.
 
 # Testing
-Salesforce requires at least
+Apex triggers all require code coverage. There must be a correspond file, following the Salesforce naming convention for Apex triggers. I.e. `MyTrigger.trg` must have a corresponding file `TestMyTrigger.cls`
+Tests are written as `Apex Classes` while Apex Triggers have their own file type.
 
 # Deployment
 In order to deploy any Apex code changes to Prod you must:
