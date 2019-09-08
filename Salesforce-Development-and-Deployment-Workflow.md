@@ -28,6 +28,7 @@ Apex triggers all require code coverage. There must be a correspond file, follow
 Tests are written as `Apex Classes` while Apex Triggers have their own file type.
 
 # Deployment
+[Overview Video](https://www.dropbox.com/s/qlbl4rx0p8booqm/Salesforce%20Deployment%20Process.mp4?dl=0)
 In order to deploy any Apex code changes to Prod you must:
 1. All tests are passing
 2. Apex code has at least 75% coverage
